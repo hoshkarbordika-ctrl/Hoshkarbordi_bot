@@ -1,1 +1,0 @@
-# Hoshkarbordi_bot
